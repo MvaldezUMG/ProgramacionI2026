@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Clase8", "Clase8\Clase8.csproj", "{B5F0F014-BEF4-48D4-B4FD-98BEB5B8FAA5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Biblioteca", "Biblioteca\Biblioteca.csproj", "{A2D6E03C-4B1D-4D97-8A13-5AFCC4B79315}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B5F0F014-BEF4-48D4-B4FD-98BEB5B8FAA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5F0F014-BEF4-48D4-B4FD-98BEB5B8FAA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5F0F014-BEF4-48D4-B4FD-98BEB5B8FAA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5F0F014-BEF4-48D4-B4FD-98BEB5B8FAA5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2D6E03C-4B1D-4D97-8A13-5AFCC4B79315}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2D6E03C-4B1D-4D97-8A13-5AFCC4B79315}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2D6E03C-4B1D-4D97-8A13-5AFCC4B79315}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2D6E03C-4B1D-4D97-8A13-5AFCC4B79315}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
