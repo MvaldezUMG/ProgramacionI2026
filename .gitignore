@@ -1,34 +1,38 @@
-.env
+## Rider/JetBrains Temporary Files
+.idea/
+*.sln.iml
+*.sln.user
+*.iml
+*.iws
 
-# User specific
-**/.idea/**/workspace.xml
-**/.idea/**/tasks.xml
-**/.idea/shelf/*
-**/.idea/dictionaries
-**/.idea/httpRequests/
-
-# Sensitive or high-churn files
-**/.idea/**/dataSources/
-**/.idea/**/dataSources.ids
-**/.idea/**/dataSources.xml
-**/.idea/**/dataSources.local.xml
-**/.idea/**/sqlDataSources.xml
-**/.idea/**/dynamic.xml
-
-# Rider
-# Rider auto-generates .iml files, and contentModel.xml
-**/.idea/**/*.iml
-**/.idea/**/contentModel.xml
-**/.idea/**/modules.xml
-
-*.suo
+## Visual Studio Temporary Files
+bin/
+obj/
+Debug/
+Release/
 *.user
-.vs/
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Resharper
+_Resharper*/
+*.[Rr]esharper
+*.DotSettings.user
+
+## Build/Package
 [Bb]in/
 [Oo]bj/
-_UpgradeReport_Files/
-[Pp]ackages/
+[Ll]ibrary/
+[Tt]emp/
+[Oo]utput/
+build/
+packages/
 
-Thumbs.db
-Desktop.ini
-.DS_Store
+## Mono/Unity
+mono_crash.*
+
+## Logs and Caches
+*.log
+*.tmp
+*.vs/
